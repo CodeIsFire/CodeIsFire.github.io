@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:21:08.762Z",
+  "generatedAt": "2026-12-07T18:27:08.514Z",
   "github": {
     "repos": 8,
     "stars": 6,
@@ -63,9 +63,9 @@
     ]
   },
   "leetcode": {
-    "total": 148,
+    "total": 150,
     "easy": 101,
-    "medium": 46,
+    "medium": 48,
     "hard": 1
   }
 }
